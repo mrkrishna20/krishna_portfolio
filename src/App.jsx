@@ -101,11 +101,18 @@ export default function App() {
               <Mail size={16} />
               <span>Get in touch</span>
             </a> */}
-
-            <a href="#resume" className="btn btn-primary">
+            <a
+              href="\Krishna _ Full Stack Engineer — Ruby on Rails, React.js & Node.js.pdf"
+              download="Krishna-Full Stack Engineer — Ruby on Rails, React.js & Node.js.pdf"
+              className="btn btn-primary"
+            >
+              <Download size={16} />
+              <span>Download Resume PDF</span>
+            </a>
+            {/* <a href="#resume" className="btn btn-primary">
               <Download size={16} />
               Resume
-            </a>
+            </a> */}
 
             <a href={`tel:${profile.phone.replace(/[^0-9+]/g, '')}`} className="btn btn-outline" title="Call directly">
               <Phone size={16} />

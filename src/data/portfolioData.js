@@ -1,7 +1,7 @@
 export const profile = {
   name: "Krishna",
   title: "Full Stack Software Engineer",
-  specialization: "Node.js • React.js • Ruby on Rails",
+  specialization: " Ruby on Rails • React.js • Node.js",
   status: "Available for Full-time Roles and Immediate Joiner",
   location: "Noida, India / Chandigarh (Ready to relocate)",
   phone: "+91 8427579444",
@@ -37,8 +37,8 @@ export const profile = {
       "Angular"
     ],
     backend: [
-      "Node.js",
       "Ruby on Rails",
+      "Node.js",
       "Express.js",
       "ActiveRecord",
       "Sidekiq & Redis",
